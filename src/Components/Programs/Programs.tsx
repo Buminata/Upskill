@@ -1,8 +1,6 @@
 import { HiDotsHorizontal } from "react-icons/hi";
 import { CgMediaLive } from "react-icons/cg";
 import { SiGoogleclassroom } from "react-icons/si";
-import { BiSolidRightArrow } from "react-icons/bi";
-import { BiSolidLeftArrow } from "react-icons/bi";
 import { motion } from "framer-motion";
 
 import { Navigation, Pagination, A11y, Autoplay } from "swiper/modules";
@@ -10,10 +8,6 @@ import { Swiper, SwiperSlide } from "swiper/react";
 
 import { programs } from "./programsData";
 import BulletsAnimation from "./BulletsAnimation";
-import "swiper/css";
-import "swiper/css/navigation";
-import "swiper/css/pagination";
-
 import "./style.css";
 const Programs = () => {
   return (

@@ -22,7 +22,9 @@ const CardPlaceholderSkeleton = () => {
         placeholder=""
         onPointerEnterCapture={() => {}}
         onPointerLeaveCapture={() => {}}
-      ></CardHeader>
+      >
+        <div></div>
+      </CardHeader>
       <CardBody
         placeholder=""
         onPointerEnterCapture={() => {}}

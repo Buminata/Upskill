@@ -2,10 +2,7 @@ import {
   FaFacebook,
   FaGithub,
   FaLinkedin,
-  FaTelegram,
-  FaTiktok,
   FaWhatsapp,
-  FaYoutube,
 } from "react-icons/fa";
 import FImg1 from "../../assets/images/Footer/uiux.png";
 import FImg2 from "../../assets/images/Footer/frontend.png";

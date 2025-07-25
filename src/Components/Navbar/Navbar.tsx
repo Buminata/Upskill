@@ -24,21 +24,21 @@ import { NavLink, useLocation } from "react-router-dom";
 
 function Navbar() {
   const location = useLocation();
-  const phoneNumber = "+93774447351";
+  // const phoneNumber = "+93774447351";
 
   // message for whatsapp
-  const message = `Hello Upskill Team!
+//   const message = `Hello Upskill Team!
 
-I came across your website and I'm interested in your online courses and physical classes. Could you please provide more details?
+// I came across your website and I'm interested in your online courses and physical classes. Could you please provide more details?
 
-Thank you!`;
+// Thank you!`;
 
-  const handleWhatsappChat = () => {
-    const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(
-      message
-    )}`;
-    window.open(url, "_blank");
-  };
+  // const handleWhatsappChat = () => {
+  //   const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(
+  //     message
+  //   )}`;
+  //   window.open(url, "_blank");
+  // };
   // End of Whatsapp Chat
 
   // sm and md screen menu state
