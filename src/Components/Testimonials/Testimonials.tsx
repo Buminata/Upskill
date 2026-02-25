@@ -1,9 +1,12 @@
-import { BsThreeDots } from "react-icons/bs";
-import { FaPause, FaPlay } from "react-icons/fa";
 import { useEffect, useRef, useState } from "react";
+import { BsThreeDots } from "react-icons/bs";
 import goggleIcon from "../../assets/images/testim-images/google-icon.png";
-import vid from "../../assets/upskill.png";
-import camaIcon from "../../assets/images/testim-images/cama-icons.png";
+import { FaStar } from "react-icons/fa";
+
+import alumni1 from "../../assets/images/testim-images/alumni1.png";
+import alumni2 from "../../assets/images/testim-images/alumni2.png";
+import alumni3 from "../../assets/images/testim-images/alumni3.png";
+import alumni4 from "../../assets/images/testim-images/alumni4.png";
 import { Navigation, Pagination, A11y, Autoplay } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
 import type { Swiper as SwiperType } from "swiper";
@@ -11,36 +14,14 @@ import type { Swiper as SwiperType } from "swiper";
 type Testimonial = {
   name: string;
   role: string;
+  course: string;
+  stars: number;
   feedback: string;
-  video: string;
+  avatar: string;
 };
 
 function Testimonials() {
-  const [playingVideo, setPlayingVideo] = useState<number | null>(null);
-  const videoRefs = useRef<(HTMLVideoElement | null)[]>([]);
   const swiperRef = useRef<SwiperType | null>(null); // <- Correct typing here
-
-  const togglePlay = (index: number) => {
-    const video = videoRefs.current[index];
-    if (video && video.paused) {
-      video.play();
-      setPlayingVideo(index);
-      if (swiperRef.current?.autoplay) {
-        swiperRef.current.autoplay.stop();
-      }
-    }
-  };
-
-  const togglePause = (index: number) => {
-    const video = videoRefs.current[index];
-    if (video) {
-      video.pause();
-      setPlayingVideo(null);
-      if (swiperRef.current?.autoplay) {
-        swiperRef.current.autoplay.start();
-      }
-    }
-  };
 
   const [isLoading, setIsLoading] = useState(true);
   const observerRef = useRef<HTMLDivElement | null>(null);
@@ -68,32 +49,40 @@ function Testimonials() {
 
   const testimonials: Testimonial[] = [
     {
-      name: "Arhamh Alshamsi",
-      role: "Web Developer",
+      name: "Rizky Pratama",
+      role: "Frontend Engineer @ Gojek",
+      course: "Bootcamp Frontend Development",
+      stars: 5,
       feedback:
-        "Ms. Marwa is the best. The place is clean and smells nice. Beginner friendly, I recommend it.",
-      video: vid,
+        "Program bootcamp di UpSkill bener-bener ngerubah hidup saya. Kurikulumnya sangat praktis dan mentornya aktif banget bantu kalau kita stuck. Sekarang saya udah kerja di salah satu tech giant Indonesia!",
+      avatar: alumni1,
     },
     {
-      name: "John Doe",
-      role: "Software Engineer",
+      name: "Siti Aminah",
+      role: "UI/UX Designer @ Tokopedia",
+      course: "Kursus Desain UI/UX",
+      stars: 5,
       feedback:
-        "The experience was amazing! The instructors are knowledgeable, and I learned a lot.",
-      video: vid,
+        "Sebagai orang yang pindah jalur karir, UpSkill ngebantu banget memahami dasar desain sampe bikin portofolio yang matang. Fasilitas belajarnya juga nyaman dan sangat mendukung.",
+      avatar: alumni2,
     },
     {
-      name: "Jane Smith",
-      role: "UI/UX Designer",
+      name: "Bagus Setiawan",
+      role: "Backend Developer @ Traveloka",
+      course: "Bootcamp Backend Development",
+      stars: 4,
       feedback:
-        "A wonderful learning environment with great resources. Highly recommended!",
-      video: vid,
+        "Materi Node.js dan Database di sini mendalam banget. Nggak cuma diajarin coding, tapi juga arsitektur sistem yang bener. Sangat worth it buat yang mau jadi pro!",
+      avatar: alumni3,
     },
     {
-      name: "Jane Smith",
-      role: "UI/UX Designer",
+      name: "Larasati Putri",
+      role: "Data Scientist @ Bukalapak",
+      course: "Kursus Analitik Data",
+      stars: 5,
       feedback:
-        "A wonderful learning environment with great resources. Highly recommended!",
-      video: vid,
+        "Proses belajarnya 'Learning by Doing'. Kita langsung pegang data asli dan bikin visualisasi yang kepake di industri. Bener-bener berasa bedanya setelah lulus.",
+      avatar: alumni4,
     },
   ];
 
@@ -101,8 +90,8 @@ function Testimonials() {
     <div ref={observerRef} className="w-full bg-white py-20 px-5 md:px-16">
       <div>
         <div className="text-start mb-10">
-          <h3 className="text-[#F16522] text-lg">Testimonials</h3>
-          <h1 className="text-4xl font-bold">Hear From Our Alumni</h1>
+          <h3 className="text-[#0099F4] text-lg font-semibold">Testimoni</h3>
+          <h1 className="text-4xl font-bold">Dengar Langsung Dari Alumni Kami</h1>
         </div>
 
         <Swiper
@@ -135,49 +124,48 @@ function Testimonials() {
                   </div>
                 </div>
               ) : (
-                <div className="w-full h-[21rem] border border-gray-900 rounded-lg">
-                  <div className="w-full px-3 h-12 border-b border-gray-300 flex justify-between items-center">
+                <div className="w-full h-[21rem] border border-gray-200 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                  <div className="w-full px-3 h-12 border-b border-gray-100 flex justify-between items-center bg-gray-50 rounded-t-lg">
                     <div className="flex items-center gap-2">
-                      <img src={camaIcon} alt="User Avatar" className="w-6 h-6" />
-                      <h4 className="text-sm">
-                        <span className="text-[#F16522] font-bold">{item.name}</span> - {item.role}
-                      </h4>
+                      <div className="w-8 h-8 rounded-full overflow-hidden bg-gray-200">
+                        <img src={item.avatar} alt={item.name} className="w-full h-full object-cover" />
+                      </div>
+                      <div className="flex flex-col">
+                        <h4 className="text-[13px] leading-tight">
+                          <span className="text-[#0099F4] font-bold">{item.name}</span>
+                        </h4>
+                        <p className="text-[10px] text-gray-500">{item.role}</p>
+                      </div>
                     </div>
-                    <BsThreeDots className="text-2xl text-gray-900 cursor-pointer" />
+                    <BsThreeDots className="text-2xl text-gray-400 cursor-pointer" />
                   </div>
 
-                  <p className="px-5 pt-5 text-lg 2xl:text-lg">{item.feedback}</p>
+                  <p className="px-5 pt-5 text-base text-gray-700 h-24 overflow-hidden">{item.feedback}</p>
 
-                  <button className="px-8 py-2 hover:bg-black duration-300 cursor-pointer hover:text-white border mx-5 mt-3 text-sm rounded-md flex justify-center items-center gap-2">
-                    <img src={goggleIcon} className="h-5" alt="Google Icon" />
-                    Read On Google
-                  </button>
+                  <div className="px-5 pt-3 flex items-center justify-between">
+                    <div className="flex flex-col">
+                      <span className="text-[11px] text-[#0066C7] font-medium">{item.course}</span>
+                      <div className="flex gap-0.5 mt-0.5">
+                        {[...Array(5)].map((_, i) => (
+                          <FaStar key={i} className={`text-[12px] ${i < item.stars ? 'text-amber-400' : 'text-gray-300'}`} />
+                        ))}
+                      </div>
+                    </div>
+                    <button className="px-4 py-1.5 hover:bg-black duration-300 cursor-pointer hover:text-white border border-gray-300 text-[10px] rounded-md flex justify-center items-center gap-2">
+                      <img src={goggleIcon} className="h-3" alt="Google Icon" />
+                      Baca di Google
+                    </button>
+                  </div>
 
-                  <div className="w-full h-[253px] border-t-4 border-[#0066C7] mt-5 bg-gray-300 relative">
-                    <video
-                      ref={(el) => (videoRefs.current[index] = el)}
-                      src={item.video}
-                      onMouseOver={() => togglePlay(index)}
-                      onMouseLeave={() => togglePause(index)}
-                      loop
-                      className="w-full cursor-pointer h-full object-cover rounded-b-lg"
-                      poster="./upskill.png"
-                    />
-                    <span className="w-14 h-14 flex justify-center items-center rounded-full absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 opacity-70">
-                      <button onMouseOver={() => togglePlay(index)}>
-                        {playingVideo === index ? (
-                          <button className="relative">
-                            <FaPlay className="text-5xl text-[#0099F4]" />
-                            <FaPause className="absolute text-[16px] text-white top-0 left-1/2 transform -translate-x-[80%] translate-y-[100%] transition duration-300" />
-                          </button>
-                        ) : (
-                          <button className="relative">
-                            <FaPlay className="text-5xl text-[#0099F4]" />
-                            <FaPlay className="absolute text-2xl text-white top-0 left-1/2 transform -translate-x-[60%] translate-y-[50%] transition duration-300" />
-                          </button>
-                        )}
-                      </button>
-                    </span>
+                  <div className="w-full h-[230px] border-t-4 border-[#0099F4] mt-5 bg-gray-100 relative">
+                    <iframe
+                      className="w-full h-full object-cover rounded-b-lg"
+                      src="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=0&mute=1&loop=1"
+                      title="YouTube video player"
+                      frameBorder="0"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                      allowFullScreen
+                    ></iframe>
                   </div>
                 </div>
               )}

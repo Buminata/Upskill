@@ -14,15 +14,15 @@ import { useRef, useState } from "react";
 import { courseData } from "./CoursesData";
 
 const RecordedClasses = () => {
-  const [courseTab, setCourseTab] = useState<string | boolean>("All");
+  const [courseTab, setCourseTab] = useState<string | boolean>("Semua");
 
   const tabItems = [
-    { name: "All", img: all },
-    { name: "UI-UX Design", img: figma },
-    { name: "Front-End Development", img: HTML },
-    { name: "Back-End Development", img: laravel },
-    { name: "Python Fundamental", img: python },
-    { name: "Kids Code", img: HTML },
+    { name: "Semua", img: all },
+    { name: "Desain UI-UX", img: figma },
+    { name: "Pengembangan Front-End", img: HTML },
+    { name: "Pengembangan Back-End", img: laravel },
+    { name: "Dasar Python", img: python },
+    { name: "Coding Anak", img: HTML },
     { name: "CIT & DIT", img: laravel },
   ];
 
@@ -46,26 +46,25 @@ const RecordedClasses = () => {
       <div className="relative">
         <div className="px-3 sm:px-6 md:px-14 lg:px-16 py-8">
           <h1 className="text-2xl sm:text-3xl lg:text-4xl text-black font-semibold">
-            Variety Of Coding & IT Courses
+            Berbagai Kursus Coding & IT
           </h1>
-          <p>Designed to enhance your skills</p>
+          <p>Dirancang untuk meningkatkan keahlian Anda</p>
         </div>
         <div className="bg-blue-950 min-h-screen py-10 ">
           <div className="text-center mb-8">
             <h1 className="text-3xl sm:text-4xl lg:text-5xl text-white font-semibold">
-              Master Coding & Design at Your Own Pace
+              Kuasai Coding & Desain Sesuai Kecepatan Anda
             </h1>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl mt-3 text-amber-500 font-semibold">
-              with Our Recorded Classes
+              dengan Kelas Rekaman Kami
             </h1>
           </div>
 
           <div className="grid gap-5 lg:gap-16 grid-cols-1 md:grid-cols-2 pb-20 w-full px-5 md:px-12 lg:px-16">
             <div className="bg-[#151a305b] border border-gray-600 rounded-lg p-6 flex w-full flex-col justify-start lg:items-start gap-y-3">
               <p className="text-white text-base sm:text-lg">
-                Take control of your learning with our recorded courses. Learn
-                from the best, on your schedule, and gain the skills needed to
-                succeed!
+                Kendalikan pembelajaran Anda dengan kursus rekaman kami. Belajar
+                dari yang terbaik, sesuai jadwal Anda, dan dapatkan keterampilan yang dibutuhkan untuk sukses!
               </p>
 
               <span className="flex items-center">
@@ -75,7 +74,7 @@ const RecordedClasses = () => {
                 <span className="text-blue-400 pl-2">
                   <h2 className="text-[#0099F4] text-lg">+1205</h2>
                 </span>
-                <h2 className="text-white pl-3">Students</h2>
+                <h2 className="text-white pl-3">Siswa</h2>
               </span>
               <span className="flex items-center">
                 <span className="bg-[#0099F4] h-9 w-9 rounded-full flex justify-center items-center">
@@ -84,19 +83,19 @@ const RecordedClasses = () => {
                 <span className="text-blue-400 pl-2">
                   <h2 className="text-[#0099F4] text-lg">+103</h2>
                 </span>
-                <h2 className="text-white pl-3">Hours of Learning</h2>
+                <h2 className="text-white pl-3">Jam Belajar</h2>
               </span>
 
-              <a href="https://hkarimi.vercel.app/" target="_blank" rel="noreferrer">
+              <a href="https://www.linkedin.com/in/mohammad-satria-arya-/" target="_blank" rel="noreferrer">
                 <button className="bg-[#0099F4] py-2 px-16 text-white rounded-lg mt-4 hover:bg-blue-500 transition">
-                  Explore Courses
+                  Jelajahi Kursus
                 </button>
               </a>
 
               <div className="flex items-center mt-4">
                 <img className="h-9" src={googleIcon} alt="Google Icon" />
                 <div className="pl-4">
-                  <p className="text-white">Google Rating</p>
+                  <p className="text-white">Rating Google</p>
                   <div className="flex items-center">
                     <h1 className="text-yellow-300 text-lg">5.0</h1>
                     {[...Array(5)].map((_, i) => (
@@ -116,7 +115,7 @@ const RecordedClasses = () => {
                   ref={videoRef}
                   className="w-full rounded-lg object-cover cursor-pointer"
                   src={Video}
-                  poster="./upskill.png"
+                  poster="./jakarta_it_hub.png"
                 />
                 <span
                   onClick={togglePlay}
@@ -142,11 +141,10 @@ const RecordedClasses = () => {
                 <button
                   key={itemBtn.name}
                   onClick={() => setCourseTab(itemBtn.name)}
-                  className={`py-2 px-5 cursor-pointer text-xs sm:text-sm md:text-base font-medium flex items-center justify-center gap-2 rounded-lg transition-all duration-300 ${
-                    itemBtn.name === courseTab
-                      ? "bg-blue-500 text-white border border-gray-300"
-                      : "bg-transparent text-white border border-gray-300"
-                  }`}
+                  className={`py-2 px-5 cursor-pointer text-xs sm:text-sm md:text-base font-medium flex items-center justify-center gap-2 rounded-lg transition-all duration-300 ${itemBtn.name === courseTab
+                    ? "bg-blue-500 text-white border border-gray-300"
+                    : "bg-transparent text-white border border-gray-300"
+                    }`}
                 >
                   <img className="h-4 sm:h-5 w-4 sm:w-5" src={itemBtn.img} alt="" />
                   {itemBtn.name}
@@ -163,55 +161,55 @@ const RecordedClasses = () => {
               >
                 {data.category === courseTab
                   ? data.details.map((cardData) => (
-                      <div
-                        key={cardData.id}
-                        className="flex h-[27rem] w-full cursor-pointer relative flex-col overflow-hidden group justify-between items-start pb-4 border bg-white border-[#E0E2E7] rounded-2xl"
-                      >
-                        <div className="w-full overflow-hidden">
-                          <img
-                            src={cardData.img}
-                            className="transition-transform duration-300 h-48 w-full ease-in-out transform group-hover:scale-110"
-                            alt=""
-                          />
-                        </div>
-                        <div className="flex flex-col px-4 justify-between items-start mt-0 gap-3">
-                          <p>{cardData.heading}</p>
-                          <h1 className="lg:text-[17px] xl:text-[18px] font-semibold">{cardData.title}</h1>
-                          <p className="flex items-center">
-                            <FaStar className="text-yellow-300" />
-                            <FaStar className="text-yellow-300" />
-                            <FaStar className="text-yellow-300" />
-                            <FaStar className="text-yellow-300" />
-                            <FaStar className="text-yellow-300 mr-2" />
-                            5.00 (1.2K)
-                          </p>
-                        </div>
-                        <div className="flex px-5 flex-col justify-between items-center gap-5 w-full m-0">
-                          <div className="flex flex-col justify-between w-full">
-                            <hr className="bg-gray-400 h-[1px] border-0 w-[100%]" />
-                            <div className="flex justify-around">
-                              <button className=" text-black flex items-center justify-center gap-3 ">
-                                <img src={bookIcon} alt="" />
-                                <p className="text-[14px]"> 8 Lessons</p>
-                              </button>
-                              <span className="bg-gray-400 h-10 w-[0.5px]"></span>
-                              <button className=" text-black flex items-center justify-center gap-3 ">
-                                <img src={preson} alt="" />
-                                <p className="text-[14px]">25k Enrolled</p>
-                              </button>
-                            </div>
-                          </div>
-                          <span className="transition-transform duration-300 ease-in-out transform group-hover:scale-110 absolute top-36 sm:top-36 lg:top-36 xl:top-40 z-1 right-7 h-16 w-16 lg:h-20 lg:w-20 flex items-center justify-center font-semibold bg-blue-500 text-white rounded-full">
-                            FREE
-                          </span>
-                        </div>
+                    <div
+                      key={cardData.id}
+                      className="flex h-[27rem] w-full cursor-pointer relative flex-col overflow-hidden group justify-between items-start pb-4 border bg-white border-[#E0E2E7] rounded-2xl"
+                    >
+                      <div className="w-full overflow-hidden">
+                        <img
+                          src={cardData.img}
+                          className="transition-transform duration-300 h-48 w-full ease-in-out transform group-hover:scale-110"
+                          alt=""
+                        />
                       </div>
-                    ))
+                      <div className="flex flex-col px-4 justify-between items-start mt-0 gap-3">
+                        <p>{cardData.heading}</p>
+                        <h1 className="lg:text-[17px] xl:text-[18px] font-semibold">{cardData.title}</h1>
+                        <p className="flex items-center">
+                          <FaStar className="text-yellow-300" />
+                          <FaStar className="text-yellow-300" />
+                          <FaStar className="text-yellow-300" />
+                          <FaStar className="text-yellow-300" />
+                          <FaStar className="text-yellow-300 mr-2" />
+                          5.00 (1.2K)
+                        </p>
+                      </div>
+                      <div className="flex px-5 flex-col justify-between items-center gap-5 w-full m-0">
+                        <div className="flex flex-col justify-between w-full">
+                          <hr className="bg-gray-400 h-[1px] border-0 w-[100%]" />
+                          <div className="flex justify-around">
+                            <button className=" text-black flex items-center justify-center gap-3 ">
+                              <img src={bookIcon} alt="" />
+                              <p className="text-[14px]"> 8 Pelajaran</p>
+                            </button>
+                            <span className="bg-gray-400 h-10 w-[0.5px]"></span>
+                            <button className=" text-black flex items-center justify-center gap-3 ">
+                              <img src={preson} alt="" />
+                              <p className="text-[14px]">25rb Terdaftar</p>
+                            </button>
+                          </div>
+                        </div>
+                        <span className="transition-transform duration-300 ease-in-out transform group-hover:scale-110 absolute top-36 sm:top-36 lg:top-36 xl:top-40 z-1 right-7 h-16 w-16 lg:h-20 lg:w-20 flex items-center justify-center font-semibold bg-blue-500 text-white rounded-full">
+                          GRATIS
+                        </span>
+                      </div>
+                    </div>
+                  ))
                   : null}
               </div>
             ))}
             <button className="bg-[#0099F4] py-2 px-16 text-white rounded-lg hover:bg-[#0099F4]">
-              Explore Courses
+              Jelajahi Kursus
             </button>
           </div>
         </div>

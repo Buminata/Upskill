@@ -101,9 +101,9 @@ const CourseCard: React.FC<CourseCardProps> = ({ course }) => {
         <button
           onClick={() => setChangeBtnBG(false)}
           className={`
-          z-[2] w-[50%] h-full text-[15px] rounded-lg`}
+           z-[2] w-[50%] h-full text-[15px] rounded-lg`}
         >
-          Explore Course
+          Jelajahi Kursus
         </button>
         <motion.div
           className={` 
@@ -121,15 +121,15 @@ const PopularLiveCourses: React.FC = () => {
   const courses: Course[] = [
     {
       id: 1,
-      type: "Part Time",
-      title: "UX/UI Design",
+      type: "Paruh Waktu",
+      title: "Desain UX/UI",
       description:
-        "Explore the features of Figma and learn how to create exceptional web and mobile UI/UX designs. By the end of this course, you will have the skills to design user-friendly and visually appealing interfaces for both web and mobile applications.",
-      price: "AFN 7,000",
-      priceLabel: "/Full Course",
+        "Jelajahi fitur-fitur Figma dan pelajari cara membuat desain UI/UX web dan mobile yang luar biasa. Di akhir kursus ini, Anda akan memiliki keterampilan untuk merancang antarmuka yang ramah pengguna dan menarik secara visual.",
+      price: "IDR 1.500.000",
+      priceLabel: "/Kursus Lengkap",
       duration: "Total 96",
-      durationLabel: "/Learning hours",
-      level: "Beginner",
+      durationLabel: "/Jam Belajar",
+      level: "Pemula",
       bgColor: "bg-[#F2F1FE]",
       // For a UX/UI Design course, use Figma, Adobe, and Adobe XD icons.
       techIcons: [
@@ -140,15 +140,15 @@ const PopularLiveCourses: React.FC = () => {
     },
     {
       id: 2,
-      type: "Part Time",
-      title: "Front-End Development",
+      type: "Paruh Waktu",
+      title: "Pengembangan Front-End",
       description:
-        "Explore the features of Figma and learn how to create exceptional web and mobile UI/UX designs. By the end of this course, you will have the skills to design user-friendly and visually appealing interfaces for both web and mobile applications.",
-      price: "AFN 7,000",
-      priceLabel: "/Full Course",
+        "Pelajari teknologi frontend terbaru termasuk React dan Next.js. Bangun aplikasi web yang responsif dan berperforma tinggi dengan standar industri terkini.",
+      price: "IDR 1.500.000",
+      priceLabel: "/Kursus Lengkap",
       duration: "Total 96",
-      durationLabel: "/Learning hours",
-      level: "Beginner",
+      durationLabel: "/Jam Belajar",
+      level: "Pemula",
       bgColor: "bg-[#FAFFEF]",
       // For a Front-End Development course, use HTML, CSS, JavaScript, and React icons.
       techIcons: [
@@ -160,15 +160,15 @@ const PopularLiveCourses: React.FC = () => {
     },
     {
       id: 3,
-      type: "Part Time",
-      title: "UX/UI Design",
+      type: "Paruh Waktu",
+      title: "Desain Grafis",
       description:
-        "Explore the features of Figma and learn how to create exceptional web and mobile UI/UX designs. By the end of this course, you will have the skills to design user-friendly and visually appealing interfaces for both web and mobile applications.",
-      price: "AFN 7,000",
-      priceLabel: "/Full Course",
+        "Kuasai alat desain profesional dan prinsip-prinsip desain untuk menciptakan konten visual yang memukau. Dari branding hingga media sosial, jadilah desainer grafis yang handal.",
+      price: "IDR 1.500.000",
+      priceLabel: "/Kursus Lengkap",
       duration: "Total 96",
-      durationLabel: "/Learning hours",
-      level: "Beginner",
+      durationLabel: "/Jam Belajar",
+      level: "Pemula",
       bgColor: "bg-[#FEF0E9]",
       // Another UX/UI Design course with a different combination of tech icons.
       techIcons: [
@@ -181,7 +181,7 @@ const PopularLiveCourses: React.FC = () => {
   return (
     <section className="mt-20 flex flex-col gap-14 items-center justify-center">
       <h1 className="md:text-center flex items-center justify-center text-3xl sm:text-4xl lg:text-[43px] text-center">
-        The Most Popular{" "}
+        Kursus Online Live{" "}
         <span className="mt-3">
           <Rings
             visible={true}
@@ -193,7 +193,7 @@ const PopularLiveCourses: React.FC = () => {
             wrapperClass=""
           />
         </span>
-        Live Online Courses
+        Paling Populer
       </h1>
 
       <div className="grid grid-cols-1 gap-7 md:grid-cols-2 xl:grid-cols-3">

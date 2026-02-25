@@ -8,37 +8,34 @@ const Subscribe: React.FC = () => {
   };
 
   return (
-    <div className="flex justify-center bg-black w-full h-[300px] items-center px-5">
-      <div className="w-full max-w-4xl py-6 flex justify-center items-center bg-white rounded-lg">
+    <div className="flex justify-center bg-[#0E1223] w-full h-[400px] items-center px-5 py-20">
+      <div className="w-full max-w-4xl py-12 flex justify-center items-center bg-white rounded-2xl shadow-xl transform translate-y-20 relative z-10">
         <form className="w-full py-5 px-10" onSubmit={handleSubmit}>
           <label className="w-full">
-            <h1 className="text-xl sm:text-2xl md:text-4xl text-start font-semibold text-gray-700 ">
-              Subscribe To Our Newsletter
+            <h1 className="text-2xl sm:text-3xl md:text-4xl text-center font-bold text-gray-800 mb-8">
+              Berlangganan <span className="text-[#0099F4]">Newsletter</span> Kami
             </h1>
-            <br />
-            <div className="flex flex-col sm:flex-row gap-2 justify-around items-center">
+            <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <input
-                className="py-2 w-full rounded-[4px] border bg-gray-50 focus:outline-0 border-gray-400 active:bg-gray-200 px-2"
+                className="py-3 w-full rounded-lg border bg-gray-50 focus:ring-2 focus:ring-[#0099F4] focus:outline-none border-gray-300 px-4 text-gray-700"
                 type="text"
                 name="name"
-                placeholder="Full name"
-                value="Hamid Karimi"
+                placeholder="Nama Lengkap"
+                defaultValue="UpSkill"
               />
               <input
-                className="py-2 w-full rounded-[4px] border bg-gray-50 focus:outline-0 border-gray-400 px-2"
+                className="py-3 w-full rounded-lg border bg-gray-50 focus:ring-2 focus:ring-[#0099F4] focus:outline-none border-gray-300 px-4 text-gray-700"
                 type="email"
                 name="email"
-                placeholder="Email"
-                value="hameedukarimi@gmail.com"
+                placeholder="Email Anda"
+                defaultValue="upskill@gmail.com"
               />
-              <a className="py-[11px] w-full" href="https://hkarimi.vercel.app/" target="_blank">
-                <button
-                className="py-[11px] w-full bg-blue-600 text-sm sm:text-[15px] font-medium rounded-[4px] cursor-pointer text-white hover:bg-blue-500"
+              <button
+                className="py-3 w-full sm:w-auto px-10 bg-[#0099F4] text-base font-semibold rounded-lg cursor-pointer text-white hover:bg-blue-600 transition-all shadow-md"
                 type="submit"
               >
-                Subscribe Now
+                Berlangganan
               </button>
-              </a>
             </div>
           </label>
         </form>

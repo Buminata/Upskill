@@ -38,15 +38,15 @@ import {
 import { Rings } from "react-loader-spinner";
 
 function CourseSection() {
-  const [courseTab, setCourseTab] = useState<string | boolean>("All");
+  const [courseTab, setCourseTab] = useState<string | boolean>("Semua");
   // const [load, setLoad] = useState(true);
 
   // tab buttons
   const tabItems = [
-    "All",
-    "Intensive Bootcamps",
-    "Weekend Courses",
-    "Kids Classes",
+    "Semua",
+    "Bootcamp Intensif",
+    "Kursus Akhir Pekan",
+    "Kelas Anak-anak",
   ];
 
   return (
@@ -55,11 +55,11 @@ function CourseSection() {
       {/* course title section */}
       <div className="flex flex-col justify-between items-center gap-8 relative pt-40 pb-60 h-[300px] bg-[#0E1223] text-white">
         <div className="text-center flex flex-col justify-center items-center gap-2 w-[700px]">
-          <h1 className="text-[25px] sm:text-[30px] md:text-[26px] lg:text-[30px] font-medium">
-            Discover <span className="text-[#FFB143]">On-Site</span>,{" "}
-            <span className="text-[#1DFF32]">Live Online</span>, and{" "}
-            <span className="text-[#F16522]">Recorded</span> courses that guide
-            you from learning to earning.
+          <h1 className="text-[25px] sm:text-[30px] md:text-[26px] lg:text-[30px] font-medium leading-10">
+            Temukan kursus <span className="text-[#FFB143]">Tatap Muka</span>,{" "}
+            <span className="text-[#1DFF32]">Live Online</span>, dan{" "}
+            <span className="text-[#F16522]">Rekaman</span> yang membimbing
+            Anda dari belajar hingga berpenghasilan.
           </h1>
         </div>
         {/* Tab Buttons */}
@@ -218,86 +218,85 @@ function CourseSection() {
         >
           {data.category === courseTab
             ? data.details.map((cardData) => (
-                <div
-                  key={cardData.id}
-                  className="flex flex-col justify-between items-start gap-5 py-4 border bg-white border-[#E0E2E7] rounded-2xl"
-                >
-                  <div className="flex justify-between items-center px-4 w-full">
-                    <div className="flex justify-center items-center gap-2">
-                      <h2 className="font-semibold text-[16px]">Part Time</h2>
-                      <span className="font-semibold">/</span>
-                      <p className="text-[16px]">{cardData.heading}</p>
-                    </div>
-                    <div>
-                      <img src={dots} className="cursor-pointer w-8" alt="" />
-                    </div>
+              <div
+                key={cardData.id}
+                className="flex flex-col justify-between items-start gap-5 py-4 border bg-white border-[#E0E2E7] rounded-2xl h-full"
+              >
+                <div className="flex justify-between items-center px-4 w-full">
+                  <div className="flex justify-center items-center gap-2">
+                    <h2 className="font-semibold text-[16px]">Paruh Waktu</h2>
+                    <span className="font-semibold">/</span>
+                    <p className="text-[16px]">{cardData.heading}</p>
                   </div>
-                  <hr className="text-[#E0E2E7] w-full" />
-                  <div className="flex flex-col px-4 justify-between items-start gap-4">
-                    <h1 className="flex justify-center items-center gap-2 lg:text-[17px] xl:text-[14px] px-1 py-[2px] bg-[#0099F4] text-white rounded-md">
-                      <img src={people} className="w-4" alt="" />
-                      {cardData.label}
-                    </h1>
-                    <h1 className="lg:text-[17px] xl:text-[18px] font-semibold">
-                      {cardData.title}
-                    </h1>
-                    <p className="text-[14.7px] text-[#313131]">
-                      {cardData.description}
-                    </p>
-                  </div>
-                  <div className="flex flex-col justify-between items-center gap-5 w-full mt-10">
-                    {cardData.KHDA && <hr className="text-[#E0E2E7] w-full" />}
-                    <div className="flex justify-between items-center px-4 w-full">
-                      <div className="flex flex-col justify-start items-start gap-2">
-                        {cardData.KHDA && (
-                          <div className="flex justify-center items-center gap-2">
-                            <img src={mark} className="w-4" alt="" />
-                            <h1 className="text-[15px] font-semibold">
-                              {cardData.KHDA}
-                            </h1>
-                            <p className="text-[15px]">Certificate</p>
-                          </div>
-                        )}
-
-                        {cardData.hours && (
-                          <div className="flex justify-center items-center gap-2">
-                            <img src={time} className="w-4" alt="" />
-                            <h1 className="text-[15px] font-semibold">
-                              {cardData.hours}
-                            </h1>
-                            <p className="text-[15px]">Hours / Week</p>
-                          </div>
-                        )}
-                      </div>
-                      <div className="flex flex-col justify-start items-start gap-2">
-                        {cardData.level && (
-                          <div className="flex justify-center items-center gap-2">
-                            <img src={beg} className="w-4" alt="" />
-                            <h1 className="text-[15px] font-semibold">
-                              {cardData.level}
-                            </h1>
-                            <p className="text-[15px]">Level</p>
-                          </div>
-                        )}
-
-                        {cardData.fee && (
-                          <div className="flex justify-center items-center gap-2">
-                            <img src={camera} className="w-4" alt="" />
-                            <h1 className="text-[15px] font-semibold">
-                              AFG {cardData.fee}
-                            </h1>
-                          </div>
-                        )}
-                      </div>
-                    </div>
-                    <div className="flex justify-center items-center px-4 w-full">
-                      <button className="bg-[#0099F4] text-white py-2 w-full rounded-lg cursor-pointer">
-                        {cardData.btn}
-                      </button>
-                    </div>
+                  <div>
+                    <img src={dots} className="cursor-pointer w-8" alt="" />
                   </div>
                 </div>
-              ))
+                <hr className="text-[#E0E2E7] w-full" />
+                <div className="flex flex-col px-4 justify-between items-start gap-4 h-full">
+                  <h1 className="flex justify-center items-center gap-2 lg:text-[17px] xl:text-[14px] px-2 py-[2px] bg-[#0099F4] text-white rounded-md">
+                    <img src={people} className="w-4" alt="" />
+                    {cardData.label}
+                  </h1>
+                  <h1 className="lg:text-[17px] xl:text-[18px] font-semibold">
+                    {cardData.title}
+                  </h1>
+                  <p className="text-[14.7px] text-[#313131]">
+                    {cardData.description}
+                  </p>
+                </div>
+                <div className="flex flex-col justify-between items-center gap-5 w-full mt-auto">
+                  {cardData.KHDA && <hr className="text-[#E0E2E7] w-full" />}
+                  <div className="flex justify-between items-center px-4 w-full">
+                    <div className="flex flex-col justify-start items-start gap-2">
+                      {cardData.KHDA && (
+                        <div className="flex justify-center items-center gap-2">
+                          <img src={mark} className="w-4" alt="" />
+                          <h1 className="text-[15px] font-semibold">
+                            {cardData.KHDA}
+                          </h1>
+                        </div>
+                      )}
+
+                      {cardData.hours && (
+                        <div className="flex justify-center items-center gap-2">
+                          <img src={time} className="w-4" alt="" />
+                          <h1 className="text-[15px] font-semibold">
+                            {cardData.hours}
+                          </h1>
+                          <p className="text-[15px]">Jam / Minggu</p>
+                        </div>
+                      )}
+                    </div>
+                    <div className="flex flex-col justify-start items-start gap-2">
+                      {cardData.level && (
+                        <div className="flex justify-center items-center gap-2">
+                          <img src={beg} className="w-4" alt="" />
+                          <h1 className="text-[15px] font-semibold">
+                            {cardData.level}
+                          </h1>
+                          <p className="text-[15px]">Tingkat</p>
+                        </div>
+                      )}
+
+                      {cardData.fee && (
+                        <div className="flex justify-center items-center gap-2">
+                          <img src={camera} className="w-4" alt="" />
+                          <h1 className="text-[15px] font-semibold">
+                            IDR {cardData.fee}
+                          </h1>
+                        </div>
+                      )}
+                    </div>
+                  </div>
+                  <div className="flex justify-center items-center px-4 w-full">
+                    <button className="bg-[#0099F4] text-white py-2 w-full rounded-lg cursor-pointer">
+                      {cardData.btn}
+                    </button>
+                  </div>
+                </div>
+              </div>
+            ))
             : ""}
         </div>
       ))}
@@ -305,9 +304,9 @@ function CourseSection() {
       <div className="flex flex-col gap-7 justify-center items-center">
         <div className="relative overflow-hidden px-5 md:px-16 py-28 text-center flex flex-col justify-center items-center gap-2">
           <h1 className="text-[25px] sm:text-[30px] md:text-[35px] lg:text-[35px] w-[90%] font-medium">
-            Provides a dynamic learning experience with
-            <span className="text-[#F16522]"> real-time interaction </span> with
-            expert instructors and peers.
+            Memberikan pengalaman belajar dinamis dengan
+            <span className="text-[#F16522]"> interaksi waktu nyata </span> bersama
+            instruktur ahli dan rekan belajar.
           </h1>
           <img src={bg} className="absolute right-0 bottom-0 w-28" alt="" />
           <img src={dot8} className="absolute left-0 top-32" alt="" />
@@ -465,11 +464,11 @@ function CourseSection() {
             {data.details.map((cardData) => (
               <div
                 key={cardData.id}
-                className="flex flex-col justify-between items-start gap-5 py-4 border bg-white border-[#E0E2E7] rounded-2xl"
+                className="flex flex-col justify-between items-start gap-5 py-4 border bg-white border-[#E0E2E7] rounded-2xl h-full"
               >
                 <div className="flex justify-between items-center px-4 w-full">
                   <div className="flex justify-center items-center gap-2">
-                    <h2 className="font-semibold text-[16px]">Part Time</h2>
+                    <h2 className="font-semibold text-[16px]">Paruh Waktu</h2>
                     <span className="font-semibold">/</span>
                     <p className="text-[16px]">{cardData.heading}</p>
                   </div>
@@ -478,8 +477,8 @@ function CourseSection() {
                   </div>
                 </div>
                 <hr className="text-[#E0E2E7] w-full" />
-                <div className="flex flex-col px-4 justify-between items-start gap-4">
-                  <h1 className="flex justify-center items-center gap-1 lg:text-[17px] xl:text-[14px] px-1 py-[2px] bg-[#019900] text-white rounded-md">
+                <div className="flex flex-col px-4 justify-between items-start gap-4 h-full">
+                  <h1 className="flex justify-center items-center gap-1 lg:text-[17px] xl:text-[14px] px-2 py-[2px] bg-[#019900] text-white rounded-md">
                     <Rings
                       visible={true}
                       height="30"
@@ -498,7 +497,7 @@ function CourseSection() {
                     {cardData.description}
                   </p>
                 </div>
-                <div className="flex flex-col justify-between items-center gap-5 w-full mt-10">
+                <div className="flex flex-col justify-between items-center gap-5 w-full mt-auto">
                   {cardData.KHDA && <hr className="text-[#E0E2E7] w-full" />}
                   <div className="flex justify-between items-center px-4 w-full">
                     <div className="flex flex-col justify-start items-start gap-2">
@@ -508,7 +507,6 @@ function CourseSection() {
                           <h1 className="text-[15px] font-semibold">
                             {cardData.KHDA}
                           </h1>
-                          <p className="text-[15px]">Certificate</p>
                         </div>
                       )}
 
@@ -518,7 +516,7 @@ function CourseSection() {
                           <h1 className="text-[15px] font-semibold">
                             {cardData.hours}
                           </h1>
-                          <p className="text-[15px]">Hours / Week</p>
+                          <p className="text-[15px]">Jam / Minggu</p>
                         </div>
                       )}
                     </div>
@@ -529,7 +527,7 @@ function CourseSection() {
                           <h1 className="text-[15px] font-semibold">
                             {cardData.level}
                           </h1>
-                          <p className="text-[15px]">Level</p>
+                          <p className="text-[15px]">Tingkat</p>
                         </div>
                       )}
 
@@ -537,7 +535,7 @@ function CourseSection() {
                         <div className="flex justify-center items-center gap-2">
                           <img src={camera} className="w-4" alt="" />
                           <h1 className="text-[15px] font-semibold">
-                            AFG {cardData.fee}
+                            IDR {cardData.fee}
                           </h1>
                         </div>
                       )}

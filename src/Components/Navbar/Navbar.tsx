@@ -24,14 +24,14 @@ import { NavLink, useLocation } from "react-router-dom";
 
 function Navbar() {
   const location = useLocation();
-  // const phoneNumber = "+93774447351";
+  // const phoneNumber = "+6287765876684";
 
   // message for whatsapp
-//   const message = `Hello Upskill Team!
+  //   const message = `Hello Upskill Team!
 
-// I came across your website and I'm interested in your online courses and physical classes. Could you please provide more details?
+  // I came across your website and I'm interested in your online courses and physical classes. Could you please provide more details?
 
-// Thank you!`;
+  // Thank you!`;
 
   // const handleWhatsappChat = () => {
   //   const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(
@@ -84,9 +84,8 @@ function Navbar() {
         <div className="w-full h-auto fixed top-0 left-0 flex justify-center items-center mt-4 z-50">
           <nav className="bg-white w-[93%] xl:w-[90%] p-4 h-auto shadow-lg rounded-lg relative">
             <div
-              className={`${
-                menuState ? "h-[25px] lg:h-[45px]" : "h-[500px]"
-              } duration-500 overflow-hidden `}
+              className={`${menuState ? "h-[25px] lg:h-[45px]" : "h-[500px]"
+                } duration-500 overflow-hidden `}
             >
               {/* logo and menu btn div start */}
               <div className="flex justify-between items-center w-full h-auto">
@@ -94,10 +93,10 @@ function Navbar() {
                 <NavLink to="/Home">
                   <div>
                     <TypeAnimation
-                      sequence={[`<UpSkillBootcamp/>`, 1000]}
+                      sequence={[`<UpSkill/>`, 1000]}
                       speed={50}
-                      repeat={2}
-                      className="text-[1rem] lg:text-[1.2rem]"
+                      repeat={Infinity}
+                      className="text-[1rem] lg:text-[1.2rem] font-bold text-[#0099F4]"
                     />
                   </div>
                 </NavLink>
@@ -117,7 +116,7 @@ function Navbar() {
                         isActive ? "bg-gray-100" : ""
                       }
                     >
-                      <p>Courses</p>
+                      <p>Kursus</p>
                     </NavLink>
 
                     {/* {courses && ( */}
@@ -133,7 +132,7 @@ function Navbar() {
                           <div className="flex p-1">
                             <div className="flex-grow  p-2">
                               <h1 className="text-black font-medium text-lg ms-3">
-                                Part-Time Study
+                                Kursus Paruh Waktu
                               </h1>
                               {/* menu card start */}
                               <div className="flex flex-col gap-2 mt-2 ">
@@ -149,7 +148,7 @@ function Navbar() {
                                         Web Design in figma
                                       </h1>
                                       <p className="text-black font-medium mt-1">
-                                        UI/UX Design
+                                        Desain UI/UX
                                       </p>
                                     </div>
                                     <GoArrowUpRight className="absolute right-0 bottom-0 text-2xl group-hover:-translate-y-1 group-hover:translate-x-1 duration-500" />
@@ -167,7 +166,7 @@ function Navbar() {
                                         HTMl , CSS , & JavaScrip
                                       </h1>
                                       <p className="text-black font-medium mt-1">
-                                        Front-End Development
+                                        Pengembangan Front-End
                                       </p>
                                     </div>
                                     <GoArrowUpRight className="absolute right-0 bottom-0 text-2xl group-hover:-translate-y-1 group-hover:translate-x-1 duration-500" />
@@ -185,7 +184,7 @@ function Navbar() {
                                         PHP , MySQL & Laravel
                                       </h1>
                                       <p className="text-black font-medium mt-1">
-                                        Back-End Development
+                                        Pengembangan Back-End
                                       </p>
                                     </div>
                                     <GoArrowUpRight className="absolute right-0 bottom-0 text-2xl group-hover:-translate-y-1 group-hover:translate-x-1 duration-500" />
@@ -207,7 +206,7 @@ function Navbar() {
                                         Data Analytics & web Development
                                       </h1>
                                       <p className="text-black font-medium mt-1">
-                                        Python Fundamentals
+                                        Dasar-dasar Python
                                       </p>
                                     </div>
                                     <GoArrowUpRight className="absolute right-0 bottom-0 text-2xl group-hover:-translate-y-1 group-hover:translate-x-1 duration-500" />
@@ -225,7 +224,7 @@ function Navbar() {
                                         Java & Android Studio
                                       </h1>
                                       <p className="text-black font-medium mt-1">
-                                        Mobile Development
+                                        Pengembangan Mobile
                                       </p>
                                     </div>
                                     <GoArrowUpRight className="absolute right-0 bottom-0 text-2xl group-hover:-translate-y-1 group-hover:translate-x-1 duration-500" />
@@ -236,7 +235,7 @@ function Navbar() {
                             </div>
                             <div className="flex-grow  p-2  border-l-2">
                               <h1 className="text-black font-medium text-lg ms-3">
-                                Intensive Bootcamps
+                                Bootcamp Intensif
                               </h1>
                               {/* menu card start */}
                               <div className="flex flex-col gap-3 mt-3 ">
@@ -249,7 +248,7 @@ function Navbar() {
                                   <div className="flex items-center justify-between relative w-full">
                                     <div>
                                       <p className="text-black font-medium mt-1 text-md">
-                                        Full Stack Development
+                                        Pengembangan Full-Stack
                                       </p>
                                     </div>
                                     <GoArrowUpRight className="absolute right-0 bottom-0 text-2xl group-hover:-translate-y-1 group-hover:translate-x-1 duration-500" />
@@ -264,7 +263,7 @@ function Navbar() {
                                   <div className="flex items-center justify-between relative w-full">
                                     <div>
                                       <p className="text-black font-medium mt-1 text-md">
-                                        Python Fundamentals
+                                        Dasar-dasar Python
                                       </p>
                                     </div>
                                     <GoArrowUpRight className="absolute right-0 bottom-0 text-2xl group-hover:-translate-y-1 group-hover:translate-x-1 duration-500" />
@@ -322,7 +321,7 @@ function Navbar() {
                           <div className="w-full h-auto p-2">
                             <NavLink to="/AllCourses">
                               <button className="bg-[#0066C7] relative hover:bg-[#0099F4] duration-300 group overflow-hidden w-full h-auto p-3 rounded-md text-white text-1xl font-medium font-sans">
-                                Browse All Courses
+                                Lihat Semua Kursus
                                 <MdOutlineKeyboardArrowRight className="absolute right-0 top-3 text-2xl translate-x-5 group-hover:-translate-x-0 duration-300" />
                               </button>
                             </NavLink>
@@ -347,54 +346,54 @@ function Navbar() {
                                   <img src={dots} alt="" />
                                 </div>
                                 <div className="flex flex-col items-start gap-2 p-4 border-b-[1.5px]">
-                                  <p className="p-2 bg-[#0066C7] rounded-lg text-white">
-                                    ON-SITE LEARNING
+                                  <p className="p-2 bg-[#0066C7] rounded-lg text-white text-xs">
+                                    PEMBELAJARAN TATAP MUKA
                                   </p>
                                   <h1 className="text-black text-lg font-medium">
                                     {uiUx
                                       ? "UI/UX Design"
                                       : frontend
-                                      ? "Front-End Development"
-                                      : backend
-                                      ? "Back-End Development"
-                                      : python
-                                      ? "Python Fundamentals"
-                                      : mobile
-                                      ? "Moblie Development"
-                                      : fullstack
-                                      ? "Full-Stack Development"
-                                      : pytfand
-                                      ? "Python Fundamentals"
-                                      : JuniorDeveloper
-                                      ? "Junoir Developer"
-                                      : JuniorGamer
-                                      ? "Junoir Gamer"
-                                      : JunoirEngineer
-                                      ? "Junoir Engineer"
-                                      : "UI/UX Design"}
+                                        ? "Front-End Development"
+                                        : backend
+                                          ? "Back-End Development"
+                                          : python
+                                            ? "Python Fundamentals"
+                                            : mobile
+                                              ? "Moblie Development"
+                                              : fullstack
+                                                ? "Full-Stack Development"
+                                                : pytfand
+                                                  ? "Python Fundamentals"
+                                                  : JuniorDeveloper
+                                                    ? "Junoir Developer"
+                                                    : JuniorGamer
+                                                      ? "Junoir Gamer"
+                                                      : JunoirEngineer
+                                                        ? "Junoir Engineer"
+                                                        : "UI/UX Design"}
                                   </h1>
                                   <p>
                                     {uiUx
                                       ? "Explore the features of Figma and learn how to create exceptional web and"
                                       : frontend
-                                      ? " Have the skills to create their own websites, transforming into a coding"
-                                      : backend
-                                      ? " Have the skills to create their own websites, transforming into a coding"
-                                      : python
-                                      ? " Have the skills to create their own websites, transforming into a coding"
-                                      : mobile
-                                      ? " Have the skills to create their own websites, transforming into a coding"
-                                      : fullstack
-                                      ? " Have the skills to create their own websites, transforming into a coding"
-                                      : pytfand
-                                      ? " Have the skills to create their own websites, transforming into a coding"
-                                      : JuniorDeveloper
-                                      ? " Have the skills to create their own websites, transforming into a coding"
-                                      : JuniorGamer
-                                      ? " Have the skills to create their own websites, transforming into a coding"
-                                      : JunoirEngineer
-                                      ? " Have the skills to create their own websites, transforming into a coding"
-                                      : " Have the skills to create their own websites, transforming into a coding"}
+                                        ? " Have the skills to create their own websites, transforming into a coding"
+                                        : backend
+                                          ? " Have the skills to create their own websites, transforming into a coding"
+                                          : python
+                                            ? " Have the skills to create their own websites, transforming into a coding"
+                                            : mobile
+                                              ? " Have the skills to create their own websites, transforming into a coding"
+                                              : fullstack
+                                                ? " Have the skills to create their own websites, transforming into a coding"
+                                                : pytfand
+                                                  ? " Have the skills to create their own websites, transforming into a coding"
+                                                  : JuniorDeveloper
+                                                    ? " Have the skills to create their own websites, transforming into a coding"
+                                                    : JuniorGamer
+                                                      ? " Have the skills to create their own websites, transforming into a coding"
+                                                      : JunoirEngineer
+                                                        ? " Have the skills to create their own websites, transforming into a coding"
+                                                        : " Have the skills to create their own websites, transforming into a coding"}
                                     Have the skills to create their own
                                     websites, transforming into a coding
                                   </p>
@@ -402,25 +401,25 @@ function Navbar() {
                                 <div className="flex flex-col items-start gap-2 p-4 border-b-[1.5px]">
                                   <h1>
                                     <span className="text-black font-medium">
-                                      Beginner
+                                      Ramah
                                     </span>{" "}
-                                    Friendly{" "}
+                                    Pemula{" "}
                                   </h1>
-                                  <p className="flex gap-2 text-black">
-                                    Price{" "}
+                                  <p className="flex gap-2 text-black text-sm">
+                                    Harga Mulai{" "}
                                     <span className="text-[#0066C7] font-medium">
-                                      AED 899
+                                      IDR 1.500.000
                                     </span>
                                   </p>
                                 </div>
                                 <div className="flex flex-col items-start gap-3 p-4 ">
                                   <h2 className="text-xl font-medium text-[#0066C7] capitalize">
-                                    AED 75.00/Hour{" "}
-                                    <span className="text-gray-300">only</span>
+                                    IDR 75.000/Jam{" "}
+                                    <span className="text-gray-300">saja</span>
                                   </h2>
                                   <div className="flex justify-center items-center w-full h-auto">
                                     <button className="bg-[#0066C7] w-full h-auto p-3 rounded-md text-white text-lg  font-medium hover:bg-[#0099F4] duration-300">
-                                      Explore Course
+                                      Jelajahi Kursus
                                     </button>
                                   </div>
                                 </div>
@@ -435,7 +434,7 @@ function Navbar() {
                     {/* )} */}
                   </li>
                   <li className="hover:bg-gray-100 font-semibold xl:text-[16px] hover:text-black duration-300 p-2 rounded-md cursor-pointer">
-                    Discover Us
+                    Tentang Kami
                   </li>
                   <li className="hover:bg-gray-100 font-semibold xl:text-[16px] hover:text-black  duration-300 p-2  rounded-md cursor-pointer flex items-center ">
                     <div>
@@ -449,29 +448,29 @@ function Navbar() {
                         wrapperClass=""
                       />
                     </div>
-                    <p>Live Courses</p>
+                    <p>Kursus Live</p>
                   </li>
                   <li className="hover:bg-gray-100 font-semibold xl:text-[16px] hover:text-black  duration-300 p-2  rounded-md cursor-pointer flex items-center gap-3">
                     <img src={record} alt="" className="w-4" />
-                    Recorded Courses
+                    Kursus Rekaman
                   </li>
                   <li className="hover:bg-gray-100 font-semibold xl:text-[16px] hover:text-black  duration-300 p-2  rounded-md cursor-pointer flex items-center gap-3">
                     <img src={kids} alt="" className="w-4" />
-                    For Kids
+                    Untuk Anak-anak
                   </li>
                 </ul>
                 {/* ul end */}
                 <div className="hidden lg:flex">
-                  <a href="https://hkarimi.vercel.app/" target="_blank">
+                  <a href="https://www.linkedin.com/in/mohammad-satria-arya-/" target="_blank">
                     <button className="border-[1.5px] text-sm border-green-500  hover:text-white duration-300 px-2 py-[10px] rounded-lg">
-                    <img src={call} alt="" />
-                  </button>
+                      <img src={call} alt="" />
+                    </button>
                   </a>
-                 <a href="https://hkarimi.vercel.app/" target="_blank">
-                   <button className="ms-2 text-sm bg-[#0066C7] hover:bg-[#0099F4] text-white duration-300 px-2 py-3 rounded-lg">
-                    Log in
-                  </button>
-                 </a>
+                  <a href="https://www.linkedin.com/in/mohammad-satria-arya-/" target="_blank">
+                    <button className="ms-2 text-sm bg-[#0066C7] hover:bg-[#0099F4] text-white duration-300 px-2 py-3 rounded-lg">
+                      Masuk
+                    </button>
+                  </a>
                 </div>
                 {/* menu button start */}
                 <button
@@ -489,10 +488,10 @@ function Navbar() {
                 {/* ul start */}
                 <ul className="flex flex-col gap-3 text-gray-500 ">
                   <li className="hover:bg-gray-100 hover:text-black  duration-300 p-2 rounded-md cursor-pointer ">
-                    Courses
+                    Kursus
                   </li>
                   <li className="hover:bg-gray-100 hover:text-black  duration-300 p-2 rounded-md cursor-pointer ">
-                    Discover Us
+                    Tentang Kami
                   </li>
                   <li className="hover:bg-gray-100 hover:text-black  duration-300 p-2 rounded-md cursor-pointer flex items-center ">
                     <div>
@@ -506,26 +505,30 @@ function Navbar() {
                         wrapperClass=""
                       />
                     </div>
-                    <p>Live Courses</p>
+                    <p>Kursus Live</p>
                   </li>
                   <li className="hover:bg-gray-100 hover:text-black  duration-300 p-2 rounded-md cursor-pointer flex items-center gap-3">
                     <img src={record} alt="" className="w-4" />
-                    Recorded Courses
+                    Kursus Rekaman
                   </li>
                   <li className="hover:bg-gray-100 hover:text-black  duration-300 p-2 rounded-md cursor-pointer flex items-center gap-3">
                     <img src={kids} alt="" className="w-4" />
-                    For Kids
+                    Untuk Anak-anak
                   </li>
                 </ul>
                 {/* ul end */}
                 {/* btns start */}
                 <div>
-                  <button className="border-[1.5px] border-green-500 hover:bg-green-500 hover:text-white duration-300 p-2 rounded-lg">
-                    Contact Us
-                  </button>
-                  <button className="ms-2 bg-[#0066C7] hover:bg-[#0099F4] text-white duration-300 p-2 rounded-lg">
-                    Log in
-                  </button>
+                  <a href="https://www.linkedin.com/in/mohammad-satria-arya-/" target="_blank">
+                    <button className="border-[1.5px] border-green-500 hover:bg-green-500 hover:text-white duration-300 p-2 rounded-lg">
+                      Hubungi Kami
+                    </button>
+                  </a>
+                  <a href="https://www.linkedin.com/in/mohammad-satria-arya-/" target="_blank">
+                    <button className="ms-2 bg-[#0066C7] hover:bg-[#0099F4] text-white duration-300 p-2 rounded-lg">
+                      Masuk
+                    </button>
+                  </a>
                 </div>
                 {/* btns end */}
 
@@ -576,12 +579,12 @@ function Navbar() {
         />
       </div> */}
       {/* <div className="fixed bottom-4 right-2"> */}
-     <a href="https://wa.me/93788198073" target="_blank">
-       <IoLogoWhatsapp
-        
-        className="fixed loader bottom-10 right-10 z-50 text-green-500 cursor-pointer"
-      />
-     </a>
+      <a href="https://wa.me/6287765876684" target="_blank">
+        <IoLogoWhatsapp
+
+          className="fixed loader bottom-10 right-10 z-50 text-green-500 cursor-pointer"
+        />
+      </a>
 
       {/* </div> */}
 

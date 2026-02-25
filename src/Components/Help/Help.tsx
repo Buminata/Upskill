@@ -14,27 +14,27 @@ import dot19 from "../../assets/images/courses/icons(11).png";
 import dot20 from "../../assets/images/courses/icons(12).png";
 import dot21 from "../../assets/images/courses/icons(13).png";
 import dot22 from "../../assets/images/courses/icons(14).png";
+
 function Help() {
   return (
     <div className="bg-[#0E1223] text-white flex flex-col justify-center items-center gap-9 py-28 px-5 relative overflow-hidden mt-10">
       <div className="flex flex-col justify-center items-center gap-4 text-center">
         <h1
-          className="text-[30px] sm:text-3xl md:text-[42px] w-full sm:w-[50%] md:w-[45%] lg:w-[45%]"
-          style={{ lineHeight: "50px" }}
+          className="text-[30px] sm:text-3xl md:text-[42px] w-full sm:w-[80%] md:w-[60%] lg:w-[50%] font-semibold"
+          style={{ lineHeight: "55px" }}
         >
-          Need Guidance? We’re Here to{" "}
-          <span className="text-[#FFC107]">Help!</span>
+          Butuh Panduan? Kami Siap{" "}
+          <span className="text-[#0099F4]">Membantu!</span>
         </h1>
-        <p className="w-[95%] sm:w-[70%] md:w-[60%] text-[15px] sm:text-[18px]">
-          Schedule a brief call with a specialist to get course guidance, more
-          information, or a personalized consultation.
+        <p className="w-[95%] sm:w-[70%] md:w-[60%] text-[15px] sm:text-[18px] text-gray-300">
+          Jadwalkan panggilan singkat dengan spesialis kami untuk mendapatkan panduan kursus, informasi lebih lanjut, atau konsultasi pribadi yang disesuaikan untuk Anda.
         </p>
       </div>
       <div>
-        <a href="https://hkarimi.vercel.app/" target="_blank">
-          <button className="bg-[#FFC107] px-9 py-2 rounded-sm cursor-pointer">
-          Contact Us
-        </button>
+        <a href="https://www.linkedin.com/in/mohammad-satria-arya-/" target="_blank">
+          <button className="bg-[#0099F4] hover:bg-blue-500 transition-colors px-12 py-3 rounded-lg cursor-pointer font-semibold text-white">
+            Hubungi Kami
+          </button>
         </a>
       </div>
       <img src={dot8} className="absolute left-0 top-32" alt="" />

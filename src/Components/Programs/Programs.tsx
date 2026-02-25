@@ -57,17 +57,17 @@ const Programs = () => {
                 <div className="mt-10 flex flex-col items-center gap-4 md:items-start">
                   <button
                     className="bg-[#0099F4] text-[18px] w-full md:w-[260px] py-3 rounded-md cursor-pointer flex justify-center items-center gap-2"
-                    aria-label="Enroll for On-Site Course"
+                    aria-label="Daftar Kursus On-Site"
                   >
                     <SiGoogleclassroom />
-                    <span>Enroll for On-Site Course</span>
+                    <span>Daftar Kursus On-Site</span>
                   </button>
                   <button
                     className="bg-[#019900] text-[18px] w-full md:w-[260px] py-3 rounded-md cursor-pointer flex justify-center items-center gap-2"
-                    aria-label="Enroll for Live Course"
+                    aria-label="Daftar Kursus Live"
                   >
                     <CgMediaLive />
-                    <span>Enroll for Live Course</span>
+                    <span>Daftar Kursus Live</span>
                   </button>
                 </div>
               </header>
@@ -92,9 +92,9 @@ const Programs = () => {
                       </p>
                       <button
                         className="px-8 py-3 bg-[#0099F4] text-white mt-5 rounded-md text-sm"
-                        aria-label="Apply Now"
+                        aria-label="Daftar Sekarang"
                       >
-                        Apply Now
+                        Daftar Sekarang
                       </button>
                     </div>
                   </article>

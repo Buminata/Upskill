@@ -18,15 +18,15 @@ import dot7 from "../../assets/images/courses/icon(7).png";
 // import { CardPlacehoderSkeleton } from "../CardPlacehodel/CardPlaceholderSkeleton";
 
 function Courses() {
-  const [courseTab, setCourseTab] = useState<string | boolean>("All");
+  const [courseTab, setCourseTab] = useState<string | boolean>("Semua");
   // const [load, setLoad] = useState(true);
 
   // tab buttons
   const tabItems = [
-    "All",
-    "Intensive Bootcamps",
-    "Weekend Courses",
-    "Kids Classes",
+    "Semua",
+    "Bootcamp Intensif",
+    "Kursus Akhir Pekan",
+    "Kelas Anak-anak",
   ];
 
   // useEffect(() => {
@@ -41,10 +41,10 @@ function Courses() {
       <div className="flex flex-col justify-between items-center gap-8 relative pt-16 pb-60 h-[300px] bg-[#0E1223] text-white">
         <div className="text-center flex flex-col justify-center items-center gap-2">
           <h1 className="text-[25px] sm:text-[30px] md:text-[35px] lg:text-[39px] font-medium">
-            Courses Catalog
+            Katalog Kursus
           </h1>
           <p className="text-[13px]">
-            On-site, live online & recorded courses available
+            Tersedia kursus Tatap Muka, Live Online & Rekaman
           </p>
         </div>
         {/* Tab Buttons */}
@@ -208,82 +208,82 @@ function Courses() {
           {/* ) : */}
           {data.category === courseTab
             ? data.details.map((cardData) => (
-                <div
-                  key={cardData.id}
-                  className="flex flex-col justify-between items-start gap-5 py-4 border bg-white border-[#E0E2E7] rounded-2xl"
-                >
-                  <div className="flex justify-between items-center px-4 w-full">
-                    <div className="flex justify-center items-center gap-2">
-                      <h2 className="font-semibold text-[16px]">Part Time</h2>
-                      <span className="font-semibold">/</span>
-                      <p className="text-[16px]">{cardData.heading}</p>
-                    </div>
-                    <div>
-                      <img src={dots} className="cursor-pointer w-8" alt="" />
-                    </div>
+              <div
+                key={cardData.id}
+                className="flex flex-col justify-between items-start gap-5 py-4 border bg-white border-[#E0E2E7] rounded-2xl"
+              >
+                <div className="flex justify-between items-center px-4 w-full">
+                  <div className="flex justify-center items-center gap-2">
+                    <h2 className="font-semibold text-[16px]">Paruh Waktu</h2>
+                    <span className="font-semibold">/</span>
+                    <p className="text-[16px]">{cardData.heading}</p>
                   </div>
-                  <hr className="text-[#E0E2E7] w-full" />
-                  <div className="flex flex-col px-4 justify-between items-start gap-8">
-                    <h1 className="lg:text-[17px] xl:text-[18px] font-semibold">
-                      {cardData.title}
-                    </h1>
-                    <p className="text-[14.7px] text-[#313131]">
-                      {cardData.description}
-                    </p>
-                  </div>
-                  <div className="flex flex-col justify-between items-center gap-5 w-full mt-10">
-                    {cardData.KHDA && <hr className="text-[#E0E2E7] w-full" />}
-                    <div className="flex justify-between items-center px-4 w-full">
-                      <div className="flex flex-col justify-start items-start gap-2">
-                        {cardData.KHDA && (
-                          <div className="flex justify-center items-center gap-2">
-                            <img src={mark} className="w-4" alt="" />
-                            <h1 className="text-[15px] font-semibold">
-                              {cardData.KHDA}
-                            </h1>
-                            <p className="text-[15px]">Certificate</p>
-                          </div>
-                        )}
-
-                        {cardData.hours && (
-                          <div className="flex justify-center items-center gap-2">
-                            <img src={time} className="w-4" alt="" />
-                            <h1 className="text-[15px] font-semibold">
-                              {cardData.hours}
-                            </h1>
-                            <p className="text-[15px]">Hours / Week</p>
-                          </div>
-                        )}
-                      </div>
-                      <div className="flex flex-col justify-start items-start gap-2">
-                        {cardData.level && (
-                          <div className="flex justify-center items-center gap-2">
-                            <img src={beg} className="w-4" alt="" />
-                            <h1 className="text-[15px] font-semibold">
-                              {cardData.level}
-                            </h1>
-                            <p className="text-[15px]">Level</p>
-                          </div>
-                        )}
-
-                        {cardData.fee && (
-                          <div className="flex justify-center items-center gap-2">
-                            <img src={camera} className="w-4" alt="" />
-                            <h1 className="text-[15px] font-semibold">
-                              AFG {cardData.fee}
-                            </h1>
-                          </div>
-                        )}
-                      </div>
-                    </div>
-                    <div className="flex justify-center items-center px-4 w-full">
-                      <button className="bg-[#0099F4] text-white py-2 w-full rounded-lg cursor-pointer">
-                        {cardData.btn}
-                      </button>
-                    </div>
+                  <div>
+                    <img src={dots} className="cursor-pointer w-8" alt="" />
                   </div>
                 </div>
-              ))
+                <hr className="text-[#E0E2E7] w-full" />
+                <div className="flex flex-col px-4 justify-between items-start gap-8">
+                  <h1 className="lg:text-[17px] xl:text-[18px] font-semibold">
+                    {cardData.title}
+                  </h1>
+                  <p className="text-[14.7px] text-[#313131]">
+                    {cardData.description}
+                  </p>
+                </div>
+                <div className="flex flex-col justify-between items-center gap-5 w-full mt-10">
+                  {cardData.KHDA && <hr className="text-[#E0E2E7] w-full" />}
+                  <div className="flex justify-between items-center px-4 w-full">
+                    <div className="flex flex-col justify-start items-start gap-2">
+                      {cardData.KHDA && (
+                        <div className="flex justify-center items-center gap-2">
+                          <img src={mark} className="w-4" alt="" />
+                          <h1 className="text-[15px] font-semibold">
+                            {cardData.KHDA}
+                          </h1>
+                          <p className="text-[15px]">Sertifikat</p>
+                        </div>
+                      )}
+
+                      {cardData.hours && (
+                        <div className="flex justify-center items-center gap-2">
+                          <img src={time} className="w-4" alt="" />
+                          <h1 className="text-[15px] font-semibold">
+                            {cardData.hours}
+                          </h1>
+                          <p className="text-[15px]">Jam / Minggu</p>
+                        </div>
+                      )}
+                    </div>
+                    <div className="flex flex-col justify-start items-start gap-2">
+                      {cardData.level && (
+                        <div className="flex justify-center items-center gap-2">
+                          <img src={beg} className="w-4" alt="" />
+                          <h1 className="text-[15px] font-semibold">
+                            {cardData.level}
+                          </h1>
+                          <p className="text-[15px]">Tingkat</p>
+                        </div>
+                      )}
+
+                      {cardData.fee && (
+                        <div className="flex justify-center items-center gap-2">
+                          <img src={camera} className="w-4" alt="" />
+                          <h1 className="text-[15px] font-semibold">
+                            IDR {cardData.fee}
+                          </h1>
+                        </div>
+                      )}
+                    </div>
+                  </div>
+                  <div className="flex justify-center items-center px-4 w-full">
+                    <button className="bg-[#0099F4] text-white py-2 w-full rounded-lg cursor-pointer">
+                      {cardData.btn}
+                    </button>
+                  </div>
+                </div>
+              </div>
+            ))
             : ""}
         </div>
       ))}

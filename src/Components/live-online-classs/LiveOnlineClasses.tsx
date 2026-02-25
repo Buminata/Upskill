@@ -1,7 +1,4 @@
-import React, { useState, useRef } from "react";
-
-import liveClassVideo from "../../assets/upskill.png";
-import { FaPause, FaPlay } from "react-icons/fa";
+import React from "react";
 import PopularLiveCourses from "../popular-live-courses/PopularLiveCourses";
 import { Rings } from "react-loader-spinner";
 
@@ -13,22 +10,22 @@ interface Step {
 
 const steps: Step[] = [
   {
-    step: "STEP 1",
-    title: "Choose Your Course",
+    step: "LANGKAH 1",
+    title: "Pilih Kursus Anda",
     description:
-      "Select from a variety of courses designed to match your career goals. Whether you’re a beginner or an advanced learner, find the perfect fit to start your journey in tech.",
+      "Pilih dari berbagai kursus yang dirancang untuk sesuai dengan tujuan karir Anda. Baik Anda pemula atau pembelajar tingkat lanjut, temukan yang paling cocok untuk memulai perjalanan Anda di bidang teknologi.",
   },
   {
-    step: "STEP 2",
-    title: "Learn with Hands-On Practice",
+    step: "LANGKAH 2",
+    title: "Belajar dengan Praktik Langsung",
     description:
-      "Get immediate access to interactive lessons and practice tests. Learn by doing, and get real-time support from our expert instructors whenever you need it.",
+      "Dapatkan akses langsung ke pelajaran interaktif dan tes praktik. Belajar sambil melakukan, dan dapatkan dukungan waktu nyata dari instruktur ahli kami kapan pun Anda membutuhkannya.",
   },
   {
-    step: "STEP 3",
-    title: "Build Your Project & Get Certified",
+    step: "LANGKAH 3",
+    title: "Bangun Proyek Anda & Dapatkan Sertifikat",
     description:
-      "Apply your new skills in a final project using our interactive playground. Once completed, earn your TeachMeCode diploma, accredited by the Dubai government and recognized globally.",
+      "Terapkan keterampilan baru Anda dalam proyek akhir menggunakan fasilitas interaktif kami. Setelah selesai, dapatkan sertifikat UpSkill yang diakui secara global.",
   },
 ];
 
@@ -53,21 +50,6 @@ const StepCard: React.FC<StepCardProps> = ({ step, title, description }) => (
 );
 
 const LiveOnlineClasses: React.FC = () => {
-  // Create a ref for the video element, with correct type annotation
-  const videoRef = useRef<HTMLVideoElement>(null);
-  const [playVideo, setPlayVideo] = useState<boolean>(false);
-
-  const togglePlayPause = () => {
-    if (videoRef.current) {
-      if (videoRef.current.paused) {
-        videoRef.current.play();
-        setPlayVideo(false);
-      } else {
-        videoRef.current.pause();
-        setPlayVideo(true);
-      }
-    }
-  };
 
   return (
     <>
@@ -85,10 +67,10 @@ const LiveOnlineClasses: React.FC = () => {
               wrapperClass=""
             />
           </span>
-          <span>Online Classes</span>
+          <span>Kelas Online</span>
         </p>
         <p className="[@media(max-width:992px)]:text-5xl text-6xl">
-          Learn Anywhere!
+          Belajar di Mana Saja!
         </p>
 
         <div className="mt-12 flex gap-12 [@media(max-width:992px)]:block h-auto">
@@ -107,30 +89,16 @@ const LiveOnlineClasses: React.FC = () => {
               relative
             "
           >
-            <video
-              onClick={togglePlayPause}
+            <iframe
               className="w-full h-full absolute object-cover"
-              ref={videoRef}
-              src={liveClassVideo}
-              autoPlay
-              muted
-              loop
-              poster="./upskill.png"
-            />
+              src="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1&mute=1&loop=1&playlist=dQw4w9WgXcQ"
+              title="Live Class Video"
+              frameBorder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowFullScreen
+            ></iframe>
 
-            <span
-              onClick={togglePlayPause}
-              className={`absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 p-4 rounded-full bg-[#0066C7] ${
-                playVideo ? "block" : "hidden"
-              }`}
-              aria-hidden="true"
-            >
-              {playVideo ? (
-                <FaPlay className="text-2xl text-white" />
-              ) : (
-                <FaPause className="text-2xl text-white" />
-              )}
-            </span>
+
           </div>
 
           {/* Steps Section */}
@@ -153,8 +121,7 @@ const LiveOnlineClasses: React.FC = () => {
             ))}
 
             <p className="text-lg -mt-5 font-semibold">
-              This certification not only validates your expertise but can also
-              boost your earning prospects by up to 30%.
+              Sertifikasi ini tidak hanya memvalidasi keahlian Anda tetapi juga dapat meningkatkan prospek penghasilan Anda hingga 30%.
             </p>
           </div>
         </div>

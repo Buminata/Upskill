@@ -506,6 +506,7 @@
   animation: l1 1s infinite;
   /* color: white; */
 }
+
 @keyframes l1 {
   100% {
     box-shadow: 0 0 0 30px #22c55e3a;
@@ -514,7 +515,8 @@
 
 .swiper-pagination {
   position: absolute;
-  bottom: 33px !important; /* Adjusted to make space for buttons */
+  bottom: 33px !important;
+  /* Adjusted to make space for buttons */
 }
 
 .swiper-pagination-bullet {
@@ -546,14 +548,16 @@
   bottom: 30px !important;
   top: auto !important;
   transform: translateY(100%);
-  font-size: 12px; /* Smaller icon size */
+  font-size: 12px;
+  /* Smaller icon size */
   z-index: 20;
 }
 
 /* Smaller icons within buttons */
 .swiper-button-next::after,
 .swiper-button-prev::after {
-  font-size: 10px; /* Reduce size of the arrow icons */
+  font-size: 10px;
+  /* Reduce size of the arrow icons */
 }
 
 /* Default positioning */
@@ -567,7 +571,7 @@
 
 
 
-.hamid-footer {
+.upskill-footer {
   position: fixed;
   bottom: 70px;
   left: 50%;
